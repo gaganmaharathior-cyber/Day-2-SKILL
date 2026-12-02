@@ -1,0 +1,28 @@
+{
+  "name": "sjbit-day-2-student-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "lab": "vite --open /?lab=1",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "mod1": "node standalone_modules/run_mod.mjs 1",
+    "task1": "tsx standalone_modules/module01_task.ts",
+    "mod2": "tsx standalone_modules/module02_props_contracts.ts",
+    "mod3": "tsx standalone_modules/module03_usestate_state.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.2"
+  }
+}
